@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electrocax E.I.R.L. · Servicios Electromecánicos Generales</title>
+<meta name="description" content="Electrocax E.I.R.L.: instalaciones eléctricas en baja y media tensión, tableros, pozos a tierra, transformadores, pararrayos, rebobinado de motores, asesoría técnica y venta de materiales eléctricos. WhatsApp 928 858 942.">
+<meta property="og:title" content="Electrocax E.I.R.L. · Servicios Electromecánicos Generales">
+<meta property="og:description" content="Instalaciones eléctricas, mantenimiento, pozos a tierra, rebobinado de motores y venta de materiales eléctricos.">
+<meta property="og:image" content="images/hero-tecnicos.jpg">
+<meta name="theme-color" content="#071440">
+<link rel="icon" type="image/png" href="images/logo-electrocax.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&amp;family=Barlow:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#FFFFFF}
+html{scroll-behavior:smooth}
+a{color:#1658D6}a:hover{color:#0A1F5C}
+.lp{font-family:'Barlow',sans-serif;color:#2B3752;overflow-x:hidden}
+.lp *{box-sizing:border-box}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 24px}
+.cond{font-family:'Barlow Condensed',sans-serif}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:40;background:rgba(7,20,64,0.96);backdrop-filter:blur(8px);border-bottom:3px solid #FFD21F}
+.hdr-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.nav{display:flex;align-items:center;gap:28px}
+.nav a{color:#E6EDFB;text-decoration:none;font-weight:600;font-size:15px;position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:#FFD21F;transition:width .25s ease}
+.nav a:hover{color:#FFFFFF}.nav a:hover::after{width:100%}
+.burger{display:none;width:44px;height:44px;align-items:center;justify-content:center;background:transparent;border:2px solid #FFD21F;color:#FFD21F;border-radius:8px;cursor:pointer}
+.mnav[hidden]{display:none}
+.mnav{display:flex;flex-direction:column;background:#071440;border-bottom:3px solid #FFD21F;padding:8px 24px 20px}
+.mnav a{color:#FFFFFF;text-decoration:none;font-weight:600;font-size:17px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,0.12)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;transition:transform .2s ease, box-shadow .2s ease, background .2s ease}
+.btn-y{background:#FFD21F;color:#0A1F5C}.btn-y:hover{color:#0A1F5C;transform:translateY(-3px);box-shadow:0 10px 24px rgba(255,210,31,0.35)}
+.btn-o{border:2px solid rgba(255,255,255,0.7);color:#FFFFFF}.btn-o:hover{color:#0A1F5C;background:#FFFFFF;transform:translateY(-3px)}
+.btn-n{background:#0A1F5C;color:#FFFFFF}.btn-n:hover{color:#FFFFFF;background:#1658D6;transform:translateY(-3px)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:#071440;color:#FFFFFF}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:75% 40%;animation:kenburns 22s ease-in-out infinite alternate}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,20,64,0.96) 0%,rgba(7,20,64,0.85) 45%,rgba(7,20,64,0.35) 100%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,0.85fr);gap:40px;align-items:center;padding-top:52px;padding-bottom:84px}
+.hero h1{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:clamp(42px,5.4vw,74px);line-height:0.92;text-transform:uppercase;letter-spacing:-0.5px}
+.hero-sub{margin:0;font-size:clamp(16px,1.6vw,19px);line-height:1.6;color:#D3DEF5;max-width:560px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:8px 14px;border:1px solid rgba(107,221,255,0.45);border-radius:999px;font-size:14px;font-weight:600;color:#BFEFFF;background:rgba(107,221,255,0.08)}
+.hero-art{position:relative;display:flex;align-items:center;justify-content:center;min-height:340px}
+.ring{position:absolute;width:330px;height:330px;border-radius:50%;border:2px dashed rgba(107,221,255,0.5);animation:spin 26s linear infinite}
+.ring2{position:absolute;width:290px;height:290px;border-radius:50%;border:3px solid rgba(255,210,31,0.35);border-left-color:#FFD21F;animation:spin 6s linear infinite reverse}
+.emblem{position:relative;width:240px;height:auto;animation:float 4.5s ease-in-out infinite;filter:drop-shadow(0 20px 40px rgba(0,0,0,0.45))}
+.spark{position:absolute;width:10px;height:10px;border-radius:50%;background:#FFD21F;box-shadow:0 0 16px 4px rgba(255,210,31,0.7);animation:blink 2.4s ease-in-out infinite}
+.bolt-float{position:absolute;animation:float 5s ease-in-out infinite}
+.wire{position:absolute;left:0;right:0;bottom:0;height:90px;width:100%}
+.wire path.pulse{stroke-dasharray:120 1400;animation:dash 3.2s linear infinite}
+
+/* marquee */
+.marq{background:#FFD21F;overflow:hidden;white-space:nowrap;border-top:3px solid #0A1F5C;border-bottom:3px solid #0A1F5C}
+.marq-track{display:inline-flex;gap:40px;padding:16px 0;animation:marquee 34s linear infinite}
+.marq-track span{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;color:#0A1F5C;text-transform:uppercase;display:inline-flex;align-items:center;gap:40px}
+.marq-track span::after{content:"";width:14px;height:20px;background:#0A1F5C;clip-path:polygon(60% 0,0 58%,42% 58%,30% 100%,100% 38%,56% 38%)}
+.marq-r .marq-track{animation-direction:reverse;animation-duration:40s}
+
+/* sections */
+.sec{padding:96px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:16px;letter-spacing:3px;text-transform:uppercase;color:#1658D6}
+.eyebrow::before{content:"";width:36px;height:4px;background:#FFD21F;display:inline-block}
+.h2{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:clamp(34px,4.4vw,58px);line-height:0.95;text-transform:uppercase;color:#0A1F5C}
+.lead{margin:0;font-size:17px;line-height:1.65}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px;align-items:center}
+.photo-frame{position:relative}
+.photo-frame img{width:100%;height:460px;object-fit:cover;display:block;clip-path:polygon(12% 0,100% 0,100% 100%,0 100%)}
+.photo-frame::before{content:"";position:absolute;left:-14px;top:0;width:100%;height:100%;background:#FFD21F;clip-path:polygon(12% 0,14% 0,2% 100%,0 100%)}
+.badge-float{position:absolute;left:-10px;bottom:28px;background:#0A1F5C;color:#FFFFFF;padding:16px 20px;display:flex;align-items:center;gap:12px;box-shadow:0 18px 40px rgba(7,20,64,0.35);animation:float 5s ease-in-out infinite}
+.values{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.value{display:flex;align-items:center;gap:10px;background:#F1F5FC;padding:14px;border-bottom:3px solid #FFD21F;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:19px;color:#0A1F5C;transition:transform .2s ease}
+.value:hover{transform:translateY(-4px)}
+.mv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.mv div{padding:22px;color:#FFFFFF}
+.mv h3{margin:0 0 8px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:24px;letter-spacing:1px}
+.mv p{margin:0;font-size:15px;line-height:1.55}
+
+/* services */
+.svc-bg{background:#F1F5FC}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.card{position:relative;background:#FFFFFF;overflow:hidden;box-shadow:0 2px 0 rgba(10,31,92,0.06);transition:transform .3s ease, box-shadow .3s ease}
+.card:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(10,31,92,0.18)}
+.card-img{height:200px;overflow:hidden;position:relative}
+.card-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.card:hover .card-img img{transform:scale(1.08)}
+.card-num{position:absolute;left:16px;top:16px;background:#FFD21F;color:#0A1F5C;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:17px;padding:2px 12px;transform:skewX(-14deg)}
+.card-body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px}
+.card-body h3{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:25px;line-height:1.05;color:#0A1F5C}
+.card-body p{margin:0;font-size:15px;line-height:1.5}
+.card::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:0;background:#FFD21F;transition:width .35s ease}
+.card:hover::after{width:100%}
+.more{display:flex;flex-wrap:wrap;gap:10px}
+.more span{display:inline-flex;align-items:center;gap:8px;background:#FFFFFF;border:1px solid #D5E0F3;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px;color:#0A1F5C;transition:background .2s ease, color .2s ease}
+.more span:hover{background:#0A1F5C;color:#FFFFFF}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;position:relative}
+.step{position:relative;background:#FFFFFF;border:1px solid #DCE5F5;padding:26px 22px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s ease, transform .2s ease}
+.step:hover{border-color:#FFD21F;transform:translateY(-4px)}
+.step-n{width:52px;height:52px;border-radius:50%;background:#0A1F5C;color:#FFD21F;display:flex;align-items:center;justify-content:center;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:24px;position:relative}
+.step-n::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid #FFD21F;opacity:0;animation:ping 2.6s ease-out infinite}
+.step h3{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;color:#0A1F5C}
+.step p{margin:0;font-size:15px;line-height:1.5}
+
+/* materials */
+.mat{background:#F1F5FC;color:#2B3752;position:relative;overflow:hidden}
+.mat .brand{border:1px solid #D5E0F3}
+.brands{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.brand{height:64px;background:#FFFFFF;display:flex;align-items:center;justify-content:center;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:24px;color:#0A1F5C;transition:transform .2s ease, background .2s ease}
+.brand:hover{transform:translateY(-4px) rotate(-1deg);background:#FFD21F}
+.gear-bg{position:absolute;right:-120px;top:-120px;width:420px;opacity:0.07;animation:spin 40s linear infinite}
+
+/* cta */
+.cta{background:#FFD21F;position:relative;overflow:hidden}
+.cta-in{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:56px 0}
+.cta h2{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:clamp(30px,3.6vw,46px);line-height:1;text-transform:uppercase;color:#0A1F5C}
+
+/* contact */
+.contact{background:#071440;color:#D3DEF5}
+.ccards{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,0.9fr) minmax(0,1.45fr) minmax(0,1fr);gap:16px}
+.ccard{background:#0F2A78;padding:22px;display:flex;gap:14px;align-items:center;border-left:0;transition:transform .2s ease, background .2s ease;text-decoration:none}
+.ccard:hover{transform:translateY(-4px);background:#14348F}
+.cicon{width:52px;height:52px;flex-shrink:0;background:#FFD21F;display:flex;align-items:center;justify-content:center;clip-path:polygon(14% 0,100% 0,86% 100%,0 100%)}
+.clabel{font-size:13px;font-weight:600;letter-spacing:1px;color:#9FB4E2;text-transform:uppercase}
+.cval{font-size:19px;font-weight:700;color:#FFFFFF;word-break:break-word}
+.foot{background:#050E30;color:#9FB4E2;font-size:14px}
+.foot-in{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;padding-bottom:24px}
+
+/* floating whatsapp */
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,0.3);text-decoration:none}
+.wa::before{content:"";position:absolute;inset:0;border-radius:50%;background:#25D366;animation:ping 2s ease-out infinite;z-index:-1}
+
+/* reveal on scroll */
+@supports (animation-timeline: view()){
+  .reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+}
+
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes blink{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1.2)}}
+@keyframes dash{from{stroke-dashoffset:1520}to{stroke-dashoffset:0}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.08)}}
+@keyframes ping{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.6);opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+
+@media (min-width: 961px){.mnav{display:none}}
+@media (max-width: 960px){
+  .nav,.hdr-cta{display:none}
+  .burger{display:flex}
+  .hero-grid{grid-template-columns:minmax(0,1fr);padding-top:40px;padding-bottom:110px;gap:24px}
+  .hero-art{min-height:280px;order:-1}
+  .ring{width:260px;height:260px}.ring2{width:210px;height:210px}.emblem{width:170px}
+  .two{grid-template-columns:minmax(0,1fr);gap:40px}
+  .photo-frame img{height:340px}
+  .sec{padding:72px 0}
+  .ccards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width: 560px){
+  .wrap{padding:0 18px}
+  .mv{grid-template-columns:minmax(0,1fr)}
+  .ccards{grid-template-columns:minmax(0,1fr)}
+  .cards{grid-template-columns:minmax(0,1fr)}
+  .hero-art{min-height:230px}
+  .ring{width:210px;height:210px}.ring2{width:170px;height:170px}.emblem{width:140px}
+  .btn{width:100%}
+  .marq-track span{font-size:18px}
+  .photo-frame img{height:280px}
+}
+@media (prefers-reduced-motion: reduce){
+  .lp *,.lp *::before,.lp *::after{animation:none !important;transition:none !important}
+}
+</style>
+</head>
+<body>
+<div class="lp">
+
+  <header class="hdr">
+    <div class="wrap hdr-in">
+      <a href="#inicio" style="display: flex; align-items: center; gap: 10px; text-decoration: none;" aria-label="Electrocax, ir al inicio">
+        <img src="images/logo-electrocax.png" alt="" style="width: 44px; height: auto;">
+        <span style="display: flex; flex-direction: column; line-height: 1;">
+          <span class="cond" style="font-weight: 900; font-size: 26px; color: #FFD21F; letter-spacing: 1px;">ELECTROCAX</span>
+          <span style="font-size: 11px; font-weight: 600; letter-spacing: 2px; color: #9FB4E2;">E.I.R.L.</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#nosotros">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proceso">Cómo trabajamos</a>
+        <a href="#materiales">Materiales</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn btn-y hdr-cta" href="https://wa.me/51928858942" target="_blank" rel="noopener">Cotizar ahora</a>
+      <button class="burger" type="button" aria-label="Abrir menú" id="burger" aria-expanded="false" aria-controls="mnav">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+      <nav class="mnav" id="mnav" aria-label="Menú móvil" hidden>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proceso">Cómo trabajamos</a>
+        <a href="#materiales">Materiales</a>
+        <a href="#contacto">Contacto</a>
+        <a class="btn btn-y" href="https://wa.me/51928858942" target="_blank" rel="noopener" style="margin-top: 16px; border-bottom: 0; color: #0A1F5C;">Cotizar por WhatsApp</a>
+      </nav>
+    
+  </header>
+
+  <section id="inicio" class="hero">
+    <img class="hero-bg" src="images/hero-tecnicos.jpg" alt="">
+    <div class="hero-shade"></div>
+    <div class="wrap hero-grid">
+      <div style="display: flex; flex-direction: column; gap: 20px;">
+        <div class="eyebrow" style="color: #6BDDFF;">Servicios electromecánicos generales</div>
+        <h1>Energía y soluciones <span style="color: #FFD21F;">que impulsan</span> tu empresa</h1>
+        <p class="hero-sub">Instalaciones eléctricas en baja y media tensión, mantenimiento, pozos a tierra, rebobinado de motores, asesoría técnica y venta de materiales para hogares, comercios e industrias.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px;">
+          <a class="btn btn-y" href="https://wa.me/51928858942" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>
+            Solicita tu cotización
+          </a>
+          <a class="btn btn-o" href="#servicios">Ver servicios</a>
+        </div>
+        <div class="chips">
+          <span class="chip">Baja y media tensión</span>
+          <span class="chip">Pozos a tierra certificados</span>
+          <span class="chip">Rebobinado de motores</span>
+          <span class="chip">Trámites INDECI</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="ring"></div>
+        <div class="ring2"></div>
+        <span class="spark" style="top: 12%; left: 22%;"></span>
+        <span class="spark" style="top: 70%; left: 14%; animation-delay: .8s;"></span>
+        <span class="spark" style="top: 24%; right: 12%; animation-delay: 1.4s;"></span>
+        <svg class="bolt-float" style="right: 6%; bottom: 10%; animation-delay: 1s;" width="46" height="60" viewBox="0 0 24 32" fill="#FFD21F"><path d="M14 0 0 18h9l-3 14L22 12h-9z"/></svg>
+        <svg class="bolt-float" style="left: 4%; top: 30%;" width="28" height="38" viewBox="0 0 24 32" fill="#6BDDFF"><path d="M14 0 0 18h9l-3 14L22 12h-9z"/></svg>
+        <img class="emblem" src="images/logo-electrocax.png" alt="">
+      </div>
+    </div>
+    <svg class="wire" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 60 C 240 10, 480 90, 720 45 S 1200 20, 1440 55" fill="none" stroke="rgba(107,221,255,0.35)" stroke-width="2"/>
+      <path class="pulse" d="M0 60 C 240 10, 480 90, 720 45 S 1200 20, 1440 55" fill="none" stroke="#FFD21F" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+  </section>
+
+  <div class="marq" aria-hidden="true">
+    <div class="marq-track">
+      <span>Instalaciones eléctricas</span><span>Tableros eléctricos</span><span>Pozos a tierra</span><span>Transformadores</span><span>Pararrayos</span><span>Rebobinado de motores</span><span>Bombas sumergibles</span><span>Cámaras de seguridad</span><span>Sistemas contra incendio</span>
+      <span>Instalaciones eléctricas</span><span>Tableros eléctricos</span><span>Pozos a tierra</span><span>Transformadores</span><span>Pararrayos</span><span>Rebobinado de motores</span><span>Bombas sumergibles</span><span>Cámaras de seguridad</span><span>Sistemas contra incendio</span>
+    </div>
+  </div>
+
+  <section id="nosotros" class="sec">
+    <div class="wrap two">
+      <div class="reveal" style="display: flex; flex-direction: column; gap: 22px;">
+        <span class="eyebrow">Quiénes somos</span>
+        <h2 class="h2">Experiencia que genera <span style="color: #1658D6;">confianza</span></h2>
+        <p class="lead"><strong style="color: #0A1F5C;">Electrocax E.I.R.L.</strong> es una empresa de servicios electromecánicos generales que atiende a hogares, comercios e industrias. Ejecutamos instalaciones eléctricas en baja y media tensión, elaboramos tableros, damos mantenimiento a motores, transformadores y pararrayos, y certificamos sistemas de puesta a tierra.</p>
+        <div class="mv">
+          <div style="background: #0A1F5C;"><h3>MISIÓN</h3><p style="color: #D3DEF5;">Brindar soluciones eléctricas y electromecánicas seguras, eficientes y a la medida de cada cliente.</p></div>
+          <div style="background: #1658D6;"><h3>VISIÓN</h3><p style="color: #EAF1FF;">Ser una empresa referente en la región por la confianza, la puntualidad y la calidad de cada trabajo.</p></div>
+        </div>
+        <div class="values">
+          <div class="value"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1658D6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Seguridad</div>
+          <div class="value"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1658D6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.2 13 7 22l5-3 5 3-1.2-9"/></svg>Calidad</div>
+          <div class="value"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1658D6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Puntualidad</div>
+          <div class="value"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1658D6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>Compromiso</div>
+        </div>
+      </div>
+      <div class="photo-frame reveal">
+        <img src="images/nosotros-tablero.jpg" alt="Técnico con casco azul revisando el cableado de un tablero eléctrico">
+        <div class="badge-float">
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="#FFD21F" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+          <span style="display: flex; flex-direction: column; line-height: 1.2;"><span class="cond" style="font-weight: 800; font-size: 20px;">Trabajo seguro</span><span style="font-size: 13px; color: #B9C8EA;">bajo normativa vigente</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios" class="sec svc-bg">
+    <div class="wrap" style="display: flex; flex-direction: column; gap: 40px;">
+      <div class="reveal" style="display: flex; flex-direction: column; gap: 16px; max-width: 760px;">
+        <span class="eyebrow">Nuestros servicios</span>
+        <h2 class="h2">Todo en electricidad, <span style="color: #1658D6;">en un solo lugar</span></h2>
+        <p class="lead">Atendemos proyectos residenciales, comerciales e industriales de principio a fin: diseño, instalación, mantenimiento, certificación y trámites.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal"><div class="card-img"><img src="images/instalaciones.jpg" alt="Electricista instalando tomacorrientes"><span class="card-num">01</span></div><div class="card-body"><h3>Instalaciones eléctricas</h3><p>Residenciales e industriales: cableado, tomacorrientes, iluminación y circuitos de fuerza.</p></div></article>
+        <article class="card reveal"><div class="card-img"><img src="images/redes-media-baja.jpg" alt="Técnicos trabajando en una red eléctrica urbana"><span class="card-num">02</span></div><div class="card-body"><h3>Redes de media y baja tensión</h3><p>Elaboración y ejecución de proyectos en redes, con trabajo seguro en altura.</p></div></article>
+        <article class="card reveal"><div class="card-img"><img src="images/tableros.jpg" alt="Tablero eléctrico con interruptores"><span class="card-num">03</span></div><div class="card-body"><h3>Tableros eléctricos</h3><p>Diseño, armado e instalación de tableros de distribución y control.</p></div></article>
+        <article class="card reveal"><div class="card-img"><img src="images/banco-medidores.jpg" alt="Cajas metálicas y banco de medidores"><span class="card-num">04</span></div><div class="card-body"><h3>Bancos de medidores</h3><p>Para edificios, condominios, mercados y locales comerciales.</p></div></article>
+        <article class="card reveal"><div class="card-img"><img src="images/pozo-a-tierra.jpg" alt="Técnico midiendo un pozo a tierra" style="object-position: 40% 60%;"><span class="card-num">05</span></div><div class="card-body"><h3>Pozos a tierra</h3><p>Elaboración, medición, mantenimiento y certificación de pozos a tierra.</p></div></article>
+        <article class="card reveal"><div class="card-img"><img src="images/transformador.jpg" alt="Transformador en una subestación"><span class="card-num">06</span></div><div class="card-body"><h3>Transformadores</h3><p>Mantenimiento preventivo y correctivo, y rebobinado de transformadores.</p></div></article>
+        <article class="card reveal"><div class="card-img"><img src="images/pararrayos.jpg" alt="Pararrayos en un poste de media tensión"><span class="card-num">07</span></div><div class="card-body"><h3>Pararrayos</h3><p>Mantenimiento y cambio de pararrayos ante descargas atmosféricas.</p></div></article>
+        <article class="card reveal"><div class="card-img"><img src="images/motores.jpg" alt="Motor eléctrico industrial"><span class="card-num">08</span></div><div class="card-body"><h3>Rebobinado y megado de motores</h3><p>Rebobinado, mantenimiento y medición de aislamiento de motores y cableados.</p></div></article>
+        <article class="card reveal"><div class="card-img"><img src="images/bombas-sumergibles.jpg" alt="Bomba sumergible funcionando en una obra"><span class="card-num">09</span></div><div class="card-body"><h3>Bombas sumergibles</h3><p>Instalación, conexión eléctrica y puesta en marcha.</p></div></article>
+      </div>
+      <div class="reveal" style="display: flex; flex-direction: column; gap: 14px;">
+        <span class="cond" style="font-weight: 800; font-size: 22px; color: #0A1F5C; letter-spacing: 1px;">ADEMÁS</span>
+        <div class="more">
+          <span>Cámaras de seguridad</span>
+          <span>Sistemas contra incendio</span>
+          <span>Máquinas industriales</span>
+          <span>Planos eléctricos</span>
+          <span>Observaciones de INDECI</span>
+          <span>Licencia de funcionamiento</span>
+          <span>Nuevo suministro (Hidrandina)</span>
+          <span>Capacitaciones</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proceso" class="sec">
+    <div class="wrap" style="display: flex; flex-direction: column; gap: 40px;">
+      <div class="reveal" style="display: flex; flex-direction: column; gap: 16px; max-width: 760px;">
+        <span class="eyebrow">Cómo trabajamos</span>
+        <h2 class="h2">De tu consulta <span style="color: #1658D6;">al trabajo terminado</span></h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><div class="step-n">1</div><h3>Nos contactas</h3><p>Escríbenos por WhatsApp o llámanos y cuéntanos qué necesitas.</p></div>
+        <div class="step reveal"><div class="step-n">2</div><h3>Evaluamos</h3><p>Revisamos tu instalación o proyecto para entender el trabajo a realizar.</p></div>
+        <div class="step reveal"><div class="step-n">3</div><h3>Cotizamos</h3><p>Te enviamos una propuesta clara con el alcance y los materiales.</p></div>
+        <div class="step reveal"><div class="step-n">4</div><h3>Ejecutamos</h3><p>Realizamos el trabajo con seguridad y te entregamos todo funcionando.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="materiales" class="sec mat">
+    <img class="gear-bg" src="images/logo-electrocax.png" alt="" aria-hidden="true">
+    <div class="wrap two" style="position: relative;">
+      <div class="reveal" style="display: flex; flex-direction: column; gap: 22px;">
+        <span class="eyebrow">Venta de materiales eléctricos</span>
+        <h2 class="h2">Materiales de <span style="color: #1658D6;">marcas líderes</span></h2>
+        <p class="lead">Cables, interruptores, tomacorrientes, cintas aislantes, iluminación y accesorios para tu obra.</p>
+        <div class="brands">
+          <div class="brand">3M</div><div class="brand">ABB</div><div class="brand" style="font-size: 20px;">Schneider Electric</div><div class="brand">INDECO</div><div class="brand">Bticino</div><div class="brand">Opalux</div><div class="brand">Cubull</div><div class="brand" style="background: #FFD21F; font-size: 20px;">¡Y más!</div>
+        </div>
+      </div>
+      <div class="photo-frame reveal">
+        <img src="images/materiales.jpg" alt="Materiales eléctricos: cables, cintas aislantes, bobinas y accesorios" style="object-position: 40% 50%;">
+      </div>
+    </div>
+  </section>
+
+  <div class="marq marq-r" aria-hidden="true">
+    <div class="marq-track">
+      <span>Seguridad</span><span>Calidad</span><span>Puntualidad</span><span>Compromiso</span><span>Seguridad</span><span>Calidad</span><span>Puntualidad</span><span>Compromiso</span>
+      <span>Seguridad</span><span>Calidad</span><span>Puntualidad</span><span>Compromiso</span><span>Seguridad</span><span>Calidad</span><span>Puntualidad</span><span>Compromiso</span>
+    </div>
+  </div>
+
+  <section id="contacto" class="sec contact">
+    <div class="wrap" style="display: flex; flex-direction: column; gap: 40px;">
+      <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap;">
+        <div style="display: flex; flex-direction: column; gap: 16px; max-width: 640px;">
+          <span class="eyebrow" style="color: #6BDDFF;">Contáctanos</span>
+          <h2 class="h2" style="color: #FFFFFF;">Solicita tu <span style="color: #FFD21F;">cotización hoy</span></h2>
+          <p class="lead">Cuéntanos qué necesitas y te respondemos por WhatsApp.</p>
+        </div>
+        <a class="btn btn-y" href="https://wa.me/51928858942" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      </div>
+      <div class="ccards">
+        <a class="ccard" href="https://wa.me/51928858942" target="_blank" rel="noopener">
+          <span class="cicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A1F5C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px;"><span class="clabel">Celular y WhatsApp</span><span class="cval cond" style="font-size: 26px; font-weight: 800;">928 858 942</span></span>
+        </a>
+        <div class="ccard">
+          <span class="cicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A1F5C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px;"><span class="clabel">Facebook</span><span class="cval">Electrocax</span></span>
+        </div>
+        <a class="ccard" href="mailto:electrocax.eirl@gmail.com">
+          <span class="cicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A1F5C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px;"><span class="clabel">Correo</span><span class="cval" style="font-size: 17px;">electrocax.eirl@gmail.com</span></span>
+        </a>
+        <div class="ccard">
+          <span class="cicon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0A1F5C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span style="display: flex; flex-direction: column; gap: 2px;"><span class="clabel">Dirección</span><span class="cval">Jr. Dos de Mayo 502</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <span style="display: flex; align-items: center; gap: 10px;">
+        <img src="images/logo-electrocax.png" alt="" style="width: 30px; height: auto;">
+        <span class="cond" style="font-weight: 800; font-size: 18px; letter-spacing: 2px; color: #FFFFFF;">ELECTROCAX E.I.R.L.</span>
+      </span>
+      <span>Servicios Electromecánicos Generales · © 2026</span>
+    </div>
+  </footer>
+
+  <a class="wa" href="https://wa.me/51928858942" target="_blank" rel="noopener" aria-label="Escribir a Electrocax por WhatsApp">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 21l1.9-5.2A8.4 8.4 0 1 1 21 11.5z"/><path d="M9 9.5c.3 1.8 1.7 3.4 3.6 4.2l1.2-1.1 1.9.8-.4 1.8c-3.4.2-6.6-2.9-6.6-6.3l1.8-.4.8 1.9z"/></svg>
+  </a>
+</div>
+<script>
+(function () {
+  var btn = document.getElementById('burger');
+  var menu = document.getElementById('mnav');
+  if (!btn || !menu) return;
+  function setOpen(open) {
+    menu.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+  }
+  btn.addEventListener('click', function () { setOpen(menu.hidden); });
+  menu.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 960) setOpen(false); });
+})();
+</script>
+</body>
+</html>
